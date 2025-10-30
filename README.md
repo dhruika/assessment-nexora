@@ -1,73 +1,89 @@
-# Welcome to your Lovable project
+NexoMart Application
+ Overview
 
-## Project info
+The NexoMart Application is a modern e-commerce web app built to provide a seamless shopping experience. It allows users to browse products, add them to the cart, and view a real-time order summary. The project is structured with a frontend built using React and TypeScript, and a backend using Node.js and Express for serving images and data.
 
-**URL**: https://lovable.dev/projects/9e58f401-df5d-46a2-9c9f-1930855b46dd
+ ->>Tech Stack
 
-## How can I edit this code?
+Frontend:
 
-There are several ways of editing your application.
+React
 
-**Use Lovable**
+TypeScript
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9e58f401-df5d-46a2-9c9f-1930855b46dd) and start prompting.
+Vite
 
-Changes made via Lovable will be committed automatically to this repo.
+Tailwind CSS
 
-**Use your preferred IDE**
+ShadCN UI
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Backend:
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Node.js
 
-Follow these steps:
+Express
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+->> Features
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+~Responsive and minimal UI
 
-# Step 3: Install the necessary dependencies.
-npm i
+~Product listing and dynamic cart functionality
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+~Real-time cart total and item management
+
+~Receipt modal for order summary
+
+~Image serving through Express backend
+
+***** Project Structure *******
+assessment-Nexora/
+│
+├── backend/           # Node.js + Express backend
+│   ├── public/images  # Product images
+│   └── server.js
+│
+├── src/               # React frontend
+│   ├── assets/        # Frontend images
+│   ├── components/    # Reusable UI components
+│   ├── pages/         # Page-level components
+│   └── services/      # API integration files
+│
+├── package.json
+├── vite.config.ts
+├── tailwind.config.ts
+└── README.md
+
+*** Getting Started ***
+1. Clone the Repository
+git clone https://github.com/dhruika/assessment-nexora.git
+cd assessment-nexora
+
+2. Install Dependencies
+npm install
+
+3. Run Backend Server
+cd backend
+npm install
+node server.js
+
+4. Run Frontend
+
+In a new terminal:
+
 npm run dev
-```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The app will start on:
+Frontend: http://localhost:8080
 
-**Use GitHub Codespaces**
+Backend: http://localhost:5000
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Submission Notes
 
-## What technologies are used for this project?
+This project was developed as part of an assessment for Nexora to demonstrate skills in React, Node.js, and modern frontend architecture.
 
-This project is built with:
+ Author
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/9e58f401-df5d-46a2-9c9f-1930855b46dd) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Dhruvika
+BBA (Computer Applications) — 3rd Year
+Frontend & MERN Developer
