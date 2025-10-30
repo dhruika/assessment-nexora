@@ -10,9 +10,15 @@ const Navbar = ({ cartItemCount }: NavbarProps) => {
     <nav className="sticky top-0 z-50 bg-card border-b border-border shadow-sm">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-2 text-xl font-bold text-foreground hover:text-primary transition-colors">
-            <Store className="w-6 h-6 text-primary" />
-            <span>NexoMart</span>
+          <Link to="/" className="flex items-center gap-2">
+            <img
+              src="/src/assets/Nexo.png"
+              alt="NexoMart Logo"
+              className="w-20 h-20 object-contain"
+            />
+            <span className="text-xl font-bold text-foreground hover:text-primary transition-colors">
+              NexoMart
+            </span>
           </Link>
 
           <div className="flex items-center gap-6">

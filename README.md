@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 NexoMart Application
  Overview
 
