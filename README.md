@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-NexoMart Application
+
+***NexoMart Application***
  Overview
 
 The NexoMart Application is a modern e-commerce web app built to provide a seamless shopping experience. It allows users to browse products, add them to the cart, and view a real-time order summary. The project is structured with a frontend built using React and TypeScript, and a backend using Node.js and Express for serving images and data.
